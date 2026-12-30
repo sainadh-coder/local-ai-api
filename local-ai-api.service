@@ -1,0 +1,14 @@
+[Unit]
+Description=EWB Local AI CRUD API
+After=network.target ollama.service
+
+[Service]
+User=haris
+WorkingDirectory=/home/haris/local-ai-api
+Environment=OLLAMA_MODEL=llama3.2:1b
+ExecStart=/home/haris/local-ai-api/venv/bin/uvicorn app.main:app --port 8000
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
