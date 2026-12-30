@@ -95,6 +95,6 @@ The following captures show the running application and real Ollama/API response
 - screenshots/01-ollama-model-reply.png — ollama list and a real model reply
 - screenshots/02-docs-endpoints.png — /docs endpoint list and a successful request
 - screenshots/03-ai-history.png — successful /ai/ask answer and the matching saved history row
-- screenshots/04-service-restart.png — pending: service status and new PID after forced restart
-- screenshots/05-journalctl-requests.png — pending: service logs showing project requests
+- screenshots/04-service-restart.png — active, enabled service with a new PID after `SIGKILL`
+- screenshots/05-journalctl-requests.png — journal entries for successful health and notes requests
 - screenshots/ui-mobile-preview.png — responsive interface at a 390 px viewport
